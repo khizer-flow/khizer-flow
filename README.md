@@ -8,7 +8,7 @@
 
 <br />
 
-<a href="https://portfolio-khizer.vercel.app/">
+<a href="https://khizer.is-a.dev/">
   <img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
 </a>
 <a href="https://www.linkedin.com/in/khizerjahangir2001">
