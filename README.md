@@ -47,7 +47,7 @@
 | **Azure WireGuard Routing** | Custom cloud VPN server deployed on Microsoft Azure with tailored IP-range routing for low-latency networking. | `Azure` `Linux` `WireGuard` |
 | **Commercial E-Commerce** | Custom storefronts, UI engineering, and speed optimization for **[Venus et Fleur](https://www.venusetfleur.com/)**, **[American Wheels](https://americanwheelscompany.com/)**, **[LG Outdoor](https://www.lgoutdoor.co.uk/)**, and **[Vision PD](https://visionpd.co.uk/)**. | `Shopify Liquid` `WooCommerce` `PHP` `JS` |
 
-> Full case studies and live demos: **[[portfolio-khizer.vercel.app](https://portfolio-khizer.vercel.app/)](https://khizer.is-a.dev)**
+> Full case studies and live demos: **https://khizer.is-a.dev**
 
 ---
 
